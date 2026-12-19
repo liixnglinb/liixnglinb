@@ -22,6 +22,7 @@ I build web and desktop tools, and write reproducible workflows for mathematical
 
 - **[Voyra](https://github.com/liixnglinb/Voyra)** — 个人网站与工具中心，包含课程表、日程规划和 AI 工具。[打开网站](https://lxlrwxs.top/)
 - **[math-modeling-skill](https://github.com/liixnglinb/math-modeling-skill)** — 面向国赛本科组的论文工作流，覆盖审题、建模求解、数值复现和审稿。也可以查看[十阶段建模工作流](https://github.com/liixnglinb/Mathmodel-skill)。
+- **[PPT 设计灵感](https://github.com/liixnglinb/ppt-design-inspiration-skill)**：把 92 种版式与动效方法整理成可复用的 AI 技能。附 [8 页可编辑样稿《月亮为什么跟着我走？》](https://github.com/liixnglinb/ppt-design-inspiration-skill/blob/main/assets/parallax.pptx)，用松树和月亮的位移差讲清视差。
 - **[Superstar-checkin](https://github.com/liixnglinb/Superstar-checkin)** — 学习通签到桌面应用。
 - **[Disk-cleanup-assistant](https://github.com/liixnglinb/Disk-cleanup-assistant)** — Windows 磁盘空间分析与清理工具。
 
